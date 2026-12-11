@@ -32,12 +32,14 @@ Meu foco é transformar projetos em ferramentas utilizáveis: código organizado
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
   <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
+  <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-CC2936?style=flat-square&logo=zabbix&logoColor=white">
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white">
 </p>
 
 - **Desenvolvimento:** Python, aplicações CLI e desktop, APIs REST, FastAPI, Django e PyQt6.
 - **Engenharia de software:** testes, organização de projetos, documentação, versionamento e manutenção.
 - **Entrega e distribuição:** GitHub Actions, CI, releases, empacotamento Linux, PyPI, APT e Flatpak.
-- **Infraestrutura:** Linux, Windows, Docker, redes, troubleshooting e suporte a ambientes corporativos.
+- **Infraestrutura e operações:** Linux, Windows, redes, troubleshooting, Zabbix, Grafana, GLPI, Active Directory e Microsoft 365.
 - **Dados:** PostgreSQL, integração de APIs, processamento e visualização de dados.
 
 ## Projetos em destaque
@@ -120,5 +122,5 @@ Mais detalhes sobre minha trajetória profissional estão no [LinkedIn](https://
 ---
 
 <p align="center">
-  Aberto a conexões, colaboração em projetos open source e oportunidades em desenvolvimento de software, Python, Linux e automação.
+  Aberto a conexões, projetos open source e oportunidades em desenvolvimento de software, Python, Linux, infraestrutura, monitoramento e automação.
 </p>
