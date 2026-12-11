@@ -1,11 +1,11 @@
 <h1 align="center">Olá, eu sou Alan Santos 👋</h1>
 
 <p align="center">
-  <strong>Redes e Infraestrutura | Monitoramento | Automação com Python</strong>
+  <strong>Desenvolvimento de Software · Python · Linux · Automação e Infraestrutura</strong>
 </p>
 
 <p align="center">
-  Profissional de TI com experiência em NOC, suporte técnico e continuidade operacional.
+  Construo ferramentas e aplicações com foco em utilidade real, qualidade de código, automação e distribuição.
 </p>
 
 <p align="center">
@@ -15,83 +15,110 @@
 
 ## Sobre mim
 
-Atuo no monitoramento de links, servidores e equipamentos de rede, com análise de alertas, identificação de incidentes e troubleshooting de conectividade. Minha experiência também inclui suporte corporativo, Active Directory, Microsoft 365, Windows, Linux e documentação técnica.
+Sou profissional de TI com experiência em suporte técnico, operações e infraestrutura. Atualmente trabalho como Assistente de TI na Alloha Fibra, atuando no suporte e na sustentação dos serviços e sistemas utilizados pela operação.
 
-Paralelamente, desenvolvo ferramentas e automações com Python para aprofundar a integração entre **infraestrutura, observabilidade e desenvolvimento de software**. Meus projetos exploram APIs, aplicações orientadas a dados, empacotamento Linux, testes automatizados, containers e CI/CD.
+Paralelamente, desenvolvo projetos próprios para resolver problemas concretos e aprofundar meus conhecimentos em engenharia de software. Tenho trabalhado principalmente com Python, Linux, APIs, aplicações desktop, automação, containers e pipelines de integração contínua.
 
-Meu objetivo é evoluir continuamente em redes e infraestrutura, com foco em monitoramento, automação, análise de incidentes e alta disponibilidade.
+Meu foco é transformar projetos em ferramentas utilizáveis: código organizado, documentação clara, testes automatizados, empacotamento e processos de release reproduzíveis. Quero construir software que seja útil para outras pessoas e que possa ser instalado, mantido e evoluído.
 
-## Competências
+## Áreas de atuação e tecnologias
 
 <p>
-  <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-CC2936?style=flat-square&logo=zabbix&logoColor=white">
-  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
 </p>
 
-- **Monitoramento e NOC:** Zabbix, Grafana, análise de alertas, eventos e logs;
-- **Redes:** diagnóstico de conectividade, ping, traceroute, TCP/IP, cabeamento e VoIP;
-- **Infraestrutura e suporte:** Active Directory, Microsoft 365, Windows, Linux e ServiceNow;
-- **Automação e backend:** Python, FastAPI, Django, APIs REST e SQL;
-- **DevOps:** Docker, Docker Compose, GitHub Actions, testes e empacotamento Linux.
-
-## Experiência profissional
-
-Atualmente sou **Assistente de TI na Alloha Fibra**, atuando no monitoramento de links, servidores e equipamentos de rede, análise de eventos, acompanhamento de incidentes, troubleshooting inicial e integração de estações ao domínio.
-
-Minha trajetória também inclui experiências em suporte técnico corporativo, manutenção de computadores e notebooks, administração do Microsoft 365, configuração de redes e atendimento remoto e presencial a usuários.
-
-Para conhecer minha trajetória completa, acesse meu [perfil no LinkedIn](https://www.linkedin.com/in/alan-1st/).
+- **Desenvolvimento:** Python, aplicações CLI e desktop, APIs REST, FastAPI, Django e PyQt6.
+- **Engenharia de software:** testes, organização de projetos, documentação, versionamento e manutenção.
+- **Entrega e distribuição:** GitHub Actions, CI, releases, empacotamento Linux, PyPI, APT e Flatpak.
+- **Infraestrutura:** Linux, Windows, Docker, redes, troubleshooting e suporte a ambientes corporativos.
+- **Dados:** PostgreSQL, integração de APIs, processamento e visualização de dados.
 
 ## Projetos em destaque
 
-### [PyGenKit](https://github.com/alan-n7x/pygenkit)
+### [Py Roku Remote](https://github.com/alan-n7x/py-roku-remote)
 
-CLI para criar, inspecionar e validar projetos Python, automatizando estruturas modernas, verificações de segurança, CI/CD, Docker e configurações de deploy.
+Aplicação desktop multiplataforma para controlar dispositivos Roku pela rede local. Desenvolvida em Python e PyQt6, com descoberta SSDP, conexão ECP, gerenciamento de dispositivos conhecidos e interface gráfica.
 
-`Python` `CLI` `PyPI` `Docker` `GitHub Actions` `Ruff` `MyPy`
+**Destaques:** aplicação desktop, integração com dispositivos, rede local e preparação de distribuição Flatpak.
+
+Python · PyQt6 · SSDP · ECP · uv · Flatpak · GitHub Actions
 
 ### [Scroll Lock LED Daemon](https://github.com/alan-n7x/scrolllock-led-daemon)
 
-Daemon Linux orientado a eventos e integrado ao systemd, com reconexão de dispositivos, watchdog, diagnóstico, logs estruturados e distribuição por PyPI e APT.
+Daemon Linux orientado a eventos que sincroniza uma tecla com o LED do teclado. Integra-se ao systemd, oferece reconexão automática, watchdog, diagnóstico e logs estruturados.
 
-`Python` `Linux` `systemd` `Debian Packaging` `Observability` `Sigstore`
+O projeto possui distribuição por **PyPI** e pacotes **APT/DEB**, além de releases com informações de proveniência e SBOM.
+
+Python · Linux · systemd · PyPI · APT · Sigstore · SLSA
+
+### [Finscope](https://github.com/alan-n7x/finscope)
+
+Aplicação de controle financeiro pessoal com dashboard, importação e conciliação de extratos, acompanhamento de dívidas, fluxo de caixa e relatórios.
+
+**Destaques:** backend assíncrono, frontend React, PostgreSQL, Docker Compose e validações automatizadas em CI.
+
+FastAPI · Python · React · PostgreSQL · Docker · GitHub Actions
 
 ### [Insight Brasil](https://github.com/alan-n7x/insights_brasil)
 
-Plataforma de BI para indicadores socioeconômicos brasileiros, com ingestão de dados do IBGE/SIDRA, API REST, PostgreSQL e dashboard interativo.
+Plataforma de dados e BI para indicadores socioeconômicos brasileiros, com ingestão de dados públicos do IBGE/SIDRA, API REST e dashboard interativo.
 
-`Django` `REST API` `PostgreSQL` `Docker` `Streamlit` `Plotly`
+Django · DRF · PostgreSQL · ETL · Streamlit · Plotly · Docker
 
-### [Infra Lab](https://github.com/alan-n7x/infra_lab)
+### [Hello Roku](https://github.com/alan-n7x/hello_roku)
 
-Laboratório prático de Linux, containers, redes, monitoramento, automação e computação em nuvem.
+Projeto de referência para desenvolvimento de canais Roku com BrightScript e SceneGraph. Inclui ferramentas em Python para validar, empacotar, verificar e implantar o canal em uma TV na rede local.
 
-`Linux` `Docker` `Networking` `Monitoring` `Ansible` `AWS`
+**Destaques:** CLI sem dependências externas, build reproduzível, testes de pacote e publicação automatizada de releases com GitHub Actions.
+
+BrightScript · SceneGraph · Python · CLI · GitHub Actions
+
+### [Stream Fetcher](https://github.com/alan-n7x/stream-fetcher)
+
+Ferramenta de linha de comando em Python para download e processamento de mídia, com integração a yt-dlp e FFmpeg e suporte a diferentes resoluções.
+
+Python · CLI · yt-dlp · FFmpeg
+
+## Como trabalho
+
+Procuro manter um fluxo de desenvolvimento que vá além de fazer o código funcionar:
+
+1. Definir o problema e documentar o comportamento esperado.
+2. Organizar o projeto e suas dependências.
+3. Automatizar verificações e testes com CI.
+4. Gerar artefatos e releases reproduzíveis quando aplicável.
+5. Documentar instalação, configuração, limitações e manutenção.
+
+Nem todo projeto está no mesmo estágio: os repositórios indicam seu escopo, instruções de instalação e recursos disponíveis. Prefiro apresentar claramente o que está implementado a prometer funcionalidades futuras como se já estivessem prontas.
+
+## Experiência profissional
+
+Atuo como **Assistente de TI na Alloha Fibra**, com atividades relacionadas a suporte, sustentação de sistemas, análise inicial de incidentes, troubleshooting e encaminhamento técnico.
+
+Minha experiência também inclui suporte técnico corporativo, manutenção de computadores e notebooks, administração de ambientes Windows e Linux, Microsoft 365 e configuração de redes.
+
+Mais detalhes sobre minha trajetória profissional estão no [LinkedIn](https://www.linkedin.com/in/alan-1st/).
 
 ## Formação
 
-- **Pós-graduação em Segurança da Informação** — FAVENI, 2024;
+- **Pós-graduação em Segurança da Informação** — FAVENI, 2024.
 - **Tecnologia em Análise e Desenvolvimento de Sistemas** — Universidade Anhanguera, 2017.
-
-## Atualmente estudando
-
-- monitoramento e observabilidade de ambientes;
-- redes, Linux e automação de infraestrutura;
-- desenvolvimento de APIs e serviços com Python;
-- Docker, CI/CD e práticas modernas de entrega de software.
 
 ## Contato
 
 - LinkedIn: [linkedin.com/in/alan-1st](https://www.linkedin.com/in/alan-1st/)
 - E-mail: [alan.profissional@outlook.com](mailto:alan.profissional@outlook.com)
+- GitHub: [github.com/alan-n7x](https://github.com/alan-n7x)
 
 ---
 
 <p align="center">
-  Aberto a conexões, colaboração em projetos e oportunidades em redes, infraestrutura, monitoramento e automação.
+  Aberto a conexões, colaboração em projetos open source e oportunidades em desenvolvimento de software, Python, Linux e automação.
 </p>
