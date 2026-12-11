@@ -74,14 +74,6 @@ Plataforma de dados e BI para indicadores socioeconômicos brasileiros, com inge
 
 Django · DRF · PostgreSQL · ETL · Streamlit · Plotly · Docker
 
-### [Hello Roku](https://github.com/alan-n7x/hello_roku)
-
-Projeto de referência para desenvolvimento de canais Roku com BrightScript e SceneGraph. Inclui ferramentas em Python para validar, empacotar, verificar e implantar o canal em uma TV na rede local.
-
-**Destaques:** CLI sem dependências externas, build reproduzível, testes de pacote e publicação automatizada de releases com GitHub Actions.
-
-BrightScript · SceneGraph · Python · CLI · GitHub Actions
-
 ### [Stream Fetcher](https://github.com/alan-n7x/stream-fetcher)
 
 Ferramenta de linha de comando em Python para download e processamento de mídia, com integração a yt-dlp e FFmpeg e suporte a diferentes resoluções.
