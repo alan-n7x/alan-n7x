@@ -5,10 +5,6 @@
 </p>
 
 <p align="center">
-  Construo ferramentas e aplicações com foco em utilidade real, qualidade de código, automação e distribuição.
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/alan-1st/">LinkedIn</a> •
   <a href="mailto:alan.profissional@outlook.com">E-mail</a>
 </p>
